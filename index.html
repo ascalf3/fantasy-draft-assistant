@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fantasy Draft Assistant is a personal-use NFL fantasy football draft analysis tool that uses read-only Yahoo Fantasy Sports data." />
+  <title>Fantasy Draft Assistant</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #131a2e;
+      --text: #f4f7fb;
+      --muted: #aab4c6;
+      --accent: #7c5cff;
+      --border: #26304a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      width: min(920px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+    header {
+      padding: 84px 0 56px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      color: #b6a8ff;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+    }
+    h1 {
+      font-size: clamp(2.5rem, 7vw, 4.8rem);
+      line-height: 1.05;
+      margin: 12px 0 20px;
+      max-width: 780px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 1.15rem;
+      max-width: 720px;
+    }
+    main { padding: 48px 0 72px; }
+    section {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 22px;
+    }
+    h2 { margin-top: 0; font-size: 1.45rem; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    ul { padding-left: 1.2rem; }
+    .badge {
+      display: inline-block;
+      padding: 7px 11px;
+      border-radius: 999px;
+      background: rgba(124,92,255,.14);
+      border: 1px solid rgba(124,92,255,.4);
+      color: #d9d1ff;
+      font-size: .9rem;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 48px;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+    a { color: #c9c0ff; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Personal Fantasy Football Project</div>
+      <h1>Fantasy Draft Assistant</h1>
+      <p class="lead">
+        A personal-use NFL fantasy football draft analysis tool designed to help evaluate
+        available players, roster needs, positional scarcity, and draft value using
+        read-only Yahoo Fantasy Sports data.
+      </p>
+      <div>
+        <span class="badge">NFL Fantasy Football</span>
+        <span class="badge">Read-Only Yahoo Data</span>
+        <span class="badge">Draft Decision Support</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>About the Project</h2>
+      <p>
+        Fantasy Draft Assistant is being developed for <strong>personal use</strong> in Yahoo
+        Fantasy Football leagues in which the project owner participates. The application is
+        intended to provide draft analysis and recommendations while leaving all final draft
+        selections and account actions under the user's control.
+      </p>
+    </section>
+
+    <section>
+      <h2>How Yahoo Fantasy Data Is Used</h2>
+      <p>The application is intended to use Yahoo Fantasy Sports API data for purposes such as:</p>
+      <ul>
+        <li>Reading league and scoring settings.</li>
+        <li>Reading roster positions and participating teams.</li>
+        <li>Reading player information and availability.</li>
+        <li>Reading draft results during an active fantasy football draft.</li>
+        <li>Maintaining an up-to-date local view of the user's roster and available player pool.</li>
+      </ul>
+      <p>
+        Yahoo data will be used only to support fantasy football analysis and draft recommendations.
+      </p>
+    </section>
+
+    <section>
+      <h2>Read-Only Design</h2>
+      <p>
+        The project is designed for <strong>read-only access</strong> to Yahoo Fantasy Sports.
+        It will not automatically submit draft selections, waiver claims, trades, roster moves,
+        or other account changes. The user remains responsible for all actions taken in Yahoo.
+      </p>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>
+        Yahoo account credentials are not stored by this website. Authentication is intended to
+        occur through Yahoo OAuth. Any access tokens used by the application will be handled by
+        the private application backend and will not be published on this site.
+      </p>
+      <p>
+        Fantasy league data is intended solely for the personal use of the authenticated user and
+        will not be sold or used for advertising.
+      </p>
+    </section>
+
+    <section>
+      <h2>Development Status</h2>
+      <p>
+        This project is currently under development. Initial use will be limited to the project
+        owner's personal Yahoo Fantasy Football account and leagues.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Fantasy Draft Assistant &middot; Personal-use software project
+    </div>
+  </footer>
+</body>
+</html>
